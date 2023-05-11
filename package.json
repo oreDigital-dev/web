@@ -7,10 +7,10 @@
     "packages/*"
   ],
   "scripts": {
-    "build": "turbo run build",
-    "dev": "turbo run dev --parallel",
-    "dev:web":"turbo run dev --scope=\"web\"",
-    "dev:api":"turbo run dev --scope=\"api\"",
+    "build": "node init && turbo run build",
+    "dev": "node init && turbo run dev --parallel",
+    "dev:web": "node init && turbo run dev --scope=\"web\"",
+    "dev:api": "node init && turbo run dev --scope=\"api\"",
     "lint": "turbo run lint",
     "format": "prettier --write \"**/*.{ts,tsx,md}\""
   },
